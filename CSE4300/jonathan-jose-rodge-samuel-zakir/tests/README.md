@@ -25,9 +25,8 @@ hangs or crashes before `main()`. Run them on Linux, e.g. the course VM.
 | `test_manager.c` | Unit tests for the manager (`server_manager.c`), using only its public API |
 | `test_client.c` | Black-box tests for the client: runs the real `client` program against a fake server, types into it, and checks what it sends and prints |
 | `test_integration.c` | End-to-end tests: runs the real `server` and several real `client` programs together and checks that messages, history and disconnects work across the whole system |
->>>>>>> ab59889 (Add chat server and end-to-end tests)
 
-New components get their own file, e.g. `test_manager.c`, plus a binary target in the `Makefile`.
+To add a component, create `tests/test_<name>.c` and add `test_<name>` to `TEST_NAMES` in the `Makefile`.
 
 ## How the worker tests work
 

@@ -1,0 +1,23 @@
+Matrix multiplication traces, 512-byte pages
+
+ijk: 223,488 accesses, 108 distinct pages
+ikj: 334,080 accesses, 108 distinct pages
+tiled: 338,688 accesses, 108 distinct pages
+
+Page faults at 24 frames
+variant      FIFO   Random      LRU    Clock      ARC      MIN
+ijk         89520    59992    86412    87227    86262    34370
+ikj          1980     1501     1800     1801     1835      808
+tiled        1296     1265      756      756      767      486
+
+Page faults at 48 frames
+variant      FIFO   Random      LRU    Clock      ARC      MIN
+ijk           288      315      108      108      108      108
+ikj           288      274      108      108      109      108
+tiled         186      301      180      201      182      144
+
+Page faults at 80 frames
+variant      FIFO   Random      LRU    Clock      ARC      MIN
+ijk           144      124      108      108      108      108
+ikj           144      124      108      108      109      108
+tiled         144      137      132      132      134      108

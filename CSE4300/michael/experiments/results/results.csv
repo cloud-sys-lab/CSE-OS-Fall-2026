@@ -1,0 +1,481 @@
+workload,policy,frames,hits,faults,hit_rate,amat_us
+Uniform random (200 pages),FIFO,10,519,9481,0.0519,9481.005
+Uniform random (200 pages),FIFO,20,1004,8996,0.1004,8996.01
+Uniform random (200 pages),FIFO,30,1539,8461,0.1539,8461.015
+Uniform random (200 pages),FIFO,40,2038,7962,0.2038,7962.02
+Uniform random (200 pages),FIFO,50,2568,7432,0.2568,7432.026
+Uniform random (200 pages),FIFO,60,3007,6993,0.3007,6993.03
+Uniform random (200 pages),FIFO,70,3526,6474,0.3526,6474.035
+Uniform random (200 pages),FIFO,80,3998,6002,0.3998,6002.04
+Uniform random (200 pages),FIFO,90,4460,5540,0.446,5540.045
+Uniform random (200 pages),FIFO,100,4973,5027,0.4973,5027.05
+Uniform random (200 pages),FIFO,110,5538,4462,0.5538,4462.055
+Uniform random (200 pages),FIFO,120,6009,3991,0.6009,3991.06
+Uniform random (200 pages),FIFO,130,6428,3572,0.6428,3572.064
+Uniform random (200 pages),FIFO,140,6945,3055,0.6945,3055.069
+Uniform random (200 pages),FIFO,150,7375,2625,0.7375,2625.074
+Uniform random (200 pages),FIFO,160,7909,2091,0.7909,2091.079
+Uniform random (200 pages),FIFO,170,8416,1584,0.8416,1584.084
+Uniform random (200 pages),FIFO,180,8883,1117,0.8883,1117.089
+Uniform random (200 pages),FIFO,190,9352,648,0.9352,648.094
+Uniform random (200 pages),FIFO,200,9800,200,0.98,200.098
+Uniform random (200 pages),Random,10,507,9493,0.0507,9493.005
+Uniform random (200 pages),Random,20,995,9005,0.0995,9005.01
+Uniform random (200 pages),Random,30,1557,8443,0.1557,8443.016
+Uniform random (200 pages),Random,40,1963,8037,0.1963,8037.02
+Uniform random (200 pages),Random,50,2452,7548,0.2452,7548.025
+Uniform random (200 pages),Random,60,2986,7014,0.2986,7014.03
+Uniform random (200 pages),Random,70,3589,6411,0.3589,6411.036
+Uniform random (200 pages),Random,80,4041,5959,0.4041,5959.04
+Uniform random (200 pages),Random,90,4478,5522,0.4478,5522.045
+Uniform random (200 pages),Random,100,5018,4982,0.5018,4982.05
+Uniform random (200 pages),Random,110,5520,4480,0.552,4480.055
+Uniform random (200 pages),Random,120,5918,4082,0.5918,4082.059
+Uniform random (200 pages),Random,130,6557,3443,0.6557,3443.066
+Uniform random (200 pages),Random,140,6893,3107,0.6893,3107.069
+Uniform random (200 pages),Random,150,7465,2535,0.7465,2535.075
+Uniform random (200 pages),Random,160,7870,2130,0.787,2130.079
+Uniform random (200 pages),Random,170,8380,1620,0.838,1620.084
+Uniform random (200 pages),Random,180,8842,1158,0.8842,1158.088
+Uniform random (200 pages),Random,190,9333,667,0.9333,667.093
+Uniform random (200 pages),Random,200,9800,200,0.98,200.098
+Uniform random (200 pages),LRU,10,519,9481,0.0519,9481.005
+Uniform random (200 pages),LRU,20,1018,8982,0.1018,8982.01
+Uniform random (200 pages),LRU,30,1554,8446,0.1554,8446.016
+Uniform random (200 pages),LRU,40,2049,7951,0.2049,7951.02
+Uniform random (200 pages),LRU,50,2535,7465,0.2535,7465.025
+Uniform random (200 pages),LRU,60,3043,6957,0.3043,6957.03
+Uniform random (200 pages),LRU,70,3495,6505,0.3495,6505.035
+Uniform random (200 pages),LRU,80,4029,5971,0.4029,5971.04
+Uniform random (200 pages),LRU,90,4521,5479,0.4521,5479.045
+Uniform random (200 pages),LRU,100,5018,4982,0.5018,4982.05
+Uniform random (200 pages),LRU,110,5514,4486,0.5514,4486.055
+Uniform random (200 pages),LRU,120,6009,3991,0.6009,3991.06
+Uniform random (200 pages),LRU,130,6473,3527,0.6473,3527.065
+Uniform random (200 pages),LRU,140,6971,3029,0.6971,3029.07
+Uniform random (200 pages),LRU,150,7430,2570,0.743,2570.074
+Uniform random (200 pages),LRU,160,7915,2085,0.7915,2085.079
+Uniform random (200 pages),LRU,170,8372,1628,0.8372,1628.084
+Uniform random (200 pages),LRU,180,8850,1150,0.885,1150.089
+Uniform random (200 pages),LRU,190,9324,676,0.9324,676.093
+Uniform random (200 pages),LRU,200,9800,200,0.98,200.098
+Uniform random (200 pages),Clock,10,518,9482,0.0518,9482.005
+Uniform random (200 pages),Clock,20,1006,8994,0.1006,8994.01
+Uniform random (200 pages),Clock,30,1545,8455,0.1545,8455.015
+Uniform random (200 pages),Clock,40,2020,7980,0.202,7980.02
+Uniform random (200 pages),Clock,50,2531,7469,0.2531,7469.025
+Uniform random (200 pages),Clock,60,3039,6961,0.3039,6961.03
+Uniform random (200 pages),Clock,70,3531,6469,0.3531,6469.035
+Uniform random (200 pages),Clock,80,3986,6014,0.3986,6014.04
+Uniform random (200 pages),Clock,90,4495,5505,0.4495,5505.045
+Uniform random (200 pages),Clock,100,5010,4990,0.501,4990.05
+Uniform random (200 pages),Clock,110,5513,4487,0.5513,4487.055
+Uniform random (200 pages),Clock,120,5962,4038,0.5962,4038.06
+Uniform random (200 pages),Clock,130,6484,3516,0.6484,3516.065
+Uniform random (200 pages),Clock,140,6961,3039,0.6961,3039.07
+Uniform random (200 pages),Clock,150,7425,2575,0.7425,2575.074
+Uniform random (200 pages),Clock,160,7911,2089,0.7911,2089.079
+Uniform random (200 pages),Clock,170,8370,1630,0.837,1630.084
+Uniform random (200 pages),Clock,180,8821,1179,0.8821,1179.088
+Uniform random (200 pages),Clock,190,9342,658,0.9342,658.093
+Uniform random (200 pages),Clock,200,9800,200,0.98,200.098
+Uniform random (200 pages),ARC,10,520,9480,0.052,9480.005
+Uniform random (200 pages),ARC,20,1051,8949,0.1051,8949.011
+Uniform random (200 pages),ARC,30,1550,8450,0.155,8450.015
+Uniform random (200 pages),ARC,40,2089,7911,0.2089,7911.021
+Uniform random (200 pages),ARC,50,2531,7469,0.2531,7469.025
+Uniform random (200 pages),ARC,60,3014,6986,0.3014,6986.03
+Uniform random (200 pages),ARC,70,3497,6503,0.3497,6503.035
+Uniform random (200 pages),ARC,80,4012,5988,0.4012,5988.04
+Uniform random (200 pages),ARC,90,4533,5467,0.4533,5467.045
+Uniform random (200 pages),ARC,100,5014,4986,0.5014,4986.05
+Uniform random (200 pages),ARC,110,5515,4485,0.5515,4485.055
+Uniform random (200 pages),ARC,120,6004,3996,0.6004,3996.06
+Uniform random (200 pages),ARC,130,6474,3526,0.6474,3526.065
+Uniform random (200 pages),ARC,140,6967,3033,0.6967,3033.07
+Uniform random (200 pages),ARC,150,7438,2562,0.7438,2562.074
+Uniform random (200 pages),ARC,160,7910,2090,0.791,2090.079
+Uniform random (200 pages),ARC,170,8386,1614,0.8386,1614.084
+Uniform random (200 pages),ARC,180,8845,1155,0.8845,1155.088
+Uniform random (200 pages),ARC,190,9327,673,0.9327,673.093
+Uniform random (200 pages),ARC,200,9800,200,0.98,200.098
+Uniform random (200 pages),MIN,10,2522,7478,0.2522,7478.025
+Uniform random (200 pages),MIN,20,3744,6256,0.3744,6256.037
+Uniform random (200 pages),MIN,30,4629,5371,0.4629,5371.046
+Uniform random (200 pages),MIN,40,5326,4674,0.5326,4674.053
+Uniform random (200 pages),MIN,50,5913,4087,0.5913,4087.059
+Uniform random (200 pages),MIN,60,6417,3583,0.6417,3583.064
+Uniform random (200 pages),MIN,70,6855,3145,0.6855,3145.069
+Uniform random (200 pages),MIN,80,7255,2745,0.7255,2745.073
+Uniform random (200 pages),MIN,90,7608,2392,0.7608,2392.076
+Uniform random (200 pages),MIN,100,7925,2075,0.7925,2075.079
+Uniform random (200 pages),MIN,110,8209,1791,0.8209,1791.082
+Uniform random (200 pages),MIN,120,8473,1527,0.8473,1527.085
+Uniform random (200 pages),MIN,130,8709,1291,0.8709,1291.087
+Uniform random (200 pages),MIN,140,8930,1070,0.893,1070.089
+Uniform random (200 pages),MIN,150,9123,877,0.9123,877.091
+Uniform random (200 pages),MIN,160,9299,701,0.9299,701.093
+Uniform random (200 pages),MIN,170,9455,545,0.9455,545.095
+Uniform random (200 pages),MIN,180,9594,406,0.9594,406.096
+Uniform random (200 pages),MIN,190,9710,290,0.971,290.097
+Uniform random (200 pages),MIN,200,9800,200,0.98,200.098
+80/20 hot-cold (200 pages),FIFO,10,1541,8459,0.1541,8459.015
+80/20 hot-cold (200 pages),FIFO,20,3014,6986,0.3014,6986.03
+80/20 hot-cold (200 pages),FIFO,30,4214,5786,0.4214,5786.042
+80/20 hot-cold (200 pages),FIFO,40,5265,4735,0.5265,4735.053
+80/20 hot-cold (200 pages),FIFO,50,6031,3969,0.6031,3969.06
+80/20 hot-cold (200 pages),FIFO,60,6621,3379,0.6621,3379.066
+80/20 hot-cold (200 pages),FIFO,70,7120,2880,0.712,2880.071
+80/20 hot-cold (200 pages),FIFO,80,7470,2530,0.747,2530.075
+80/20 hot-cold (200 pages),FIFO,90,7811,2189,0.7811,2189.078
+80/20 hot-cold (200 pages),FIFO,100,8095,1905,0.8095,1905.081
+80/20 hot-cold (200 pages),FIFO,110,8349,1651,0.8349,1651.083
+80/20 hot-cold (200 pages),FIFO,120,8575,1425,0.8575,1425.086
+80/20 hot-cold (200 pages),FIFO,130,8775,1225,0.8775,1225.088
+80/20 hot-cold (200 pages),FIFO,140,8891,1109,0.8891,1109.089
+80/20 hot-cold (200 pages),FIFO,150,9102,898,0.9102,898.091
+80/20 hot-cold (200 pages),FIFO,160,9250,750,0.925,750.092
+80/20 hot-cold (200 pages),FIFO,170,9386,614,0.9386,614.094
+80/20 hot-cold (200 pages),FIFO,180,9538,462,0.9538,462.095
+80/20 hot-cold (200 pages),FIFO,190,9666,334,0.9666,334.097
+80/20 hot-cold (200 pages),FIFO,200,9800,200,0.98,200.098
+80/20 hot-cold (200 pages),Random,10,1555,8445,0.1555,8445.016
+80/20 hot-cold (200 pages),Random,20,2990,7010,0.299,7010.03
+80/20 hot-cold (200 pages),Random,30,4183,5817,0.4183,5817.042
+80/20 hot-cold (200 pages),Random,40,5218,4782,0.5218,4782.052
+80/20 hot-cold (200 pages),Random,50,5954,4046,0.5954,4046.06
+80/20 hot-cold (200 pages),Random,60,6610,3390,0.661,3390.066
+80/20 hot-cold (200 pages),Random,70,7148,2852,0.7148,2852.071
+80/20 hot-cold (200 pages),Random,80,7549,2451,0.7549,2451.075
+80/20 hot-cold (200 pages),Random,90,7790,2210,0.779,2210.078
+80/20 hot-cold (200 pages),Random,100,8063,1937,0.8063,1937.081
+80/20 hot-cold (200 pages),Random,110,8379,1621,0.8379,1621.084
+80/20 hot-cold (200 pages),Random,120,8560,1440,0.856,1440.086
+80/20 hot-cold (200 pages),Random,130,8765,1235,0.8765,1235.088
+80/20 hot-cold (200 pages),Random,140,8942,1058,0.8942,1058.089
+80/20 hot-cold (200 pages),Random,150,9085,915,0.9085,915.091
+80/20 hot-cold (200 pages),Random,160,9237,763,0.9237,763.092
+80/20 hot-cold (200 pages),Random,170,9413,587,0.9413,587.094
+80/20 hot-cold (200 pages),Random,180,9534,466,0.9534,466.095
+80/20 hot-cold (200 pages),Random,190,9682,318,0.9682,318.097
+80/20 hot-cold (200 pages),Random,200,9800,200,0.98,200.098
+80/20 hot-cold (200 pages),LRU,10,1566,8434,0.1566,8434.016
+80/20 hot-cold (200 pages),LRU,20,3131,6869,0.3131,6869.031
+80/20 hot-cold (200 pages),LRU,30,4551,5449,0.4551,5449.046
+80/20 hot-cold (200 pages),LRU,40,5834,4166,0.5834,4166.058
+80/20 hot-cold (200 pages),LRU,50,6888,3112,0.6888,3112.069
+80/20 hot-cold (200 pages),LRU,60,7662,2338,0.7662,2338.077
+80/20 hot-cold (200 pages),LRU,70,8149,1851,0.8149,1851.081
+80/20 hot-cold (200 pages),LRU,80,8411,1589,0.8411,1589.084
+80/20 hot-cold (200 pages),LRU,90,8587,1413,0.8587,1413.086
+80/20 hot-cold (200 pages),LRU,100,8708,1292,0.8708,1292.087
+80/20 hot-cold (200 pages),LRU,110,8834,1166,0.8834,1166.088
+80/20 hot-cold (200 pages),LRU,120,8942,1058,0.8942,1058.089
+80/20 hot-cold (200 pages),LRU,130,9054,946,0.9054,946.091
+80/20 hot-cold (200 pages),LRU,140,9176,824,0.9176,824.092
+80/20 hot-cold (200 pages),LRU,150,9283,717,0.9283,717.093
+80/20 hot-cold (200 pages),LRU,160,9410,590,0.941,590.094
+80/20 hot-cold (200 pages),LRU,170,9509,491,0.9509,491.095
+80/20 hot-cold (200 pages),LRU,180,9613,387,0.9613,387.096
+80/20 hot-cold (200 pages),LRU,190,9709,291,0.9709,291.097
+80/20 hot-cold (200 pages),LRU,200,9800,200,0.98,200.098
+80/20 hot-cold (200 pages),Clock,10,1556,8444,0.1556,8444.016
+80/20 hot-cold (200 pages),Clock,20,3083,6917,0.3083,6917.031
+80/20 hot-cold (200 pages),Clock,30,4397,5603,0.4397,5603.044
+80/20 hot-cold (200 pages),Clock,40,5587,4413,0.5587,4413.056
+80/20 hot-cold (200 pages),Clock,50,6541,3459,0.6541,3459.065
+80/20 hot-cold (200 pages),Clock,60,7336,2664,0.7336,2664.073
+80/20 hot-cold (200 pages),Clock,70,7900,2100,0.79,2100.079
+80/20 hot-cold (200 pages),Clock,80,8269,1731,0.8269,1731.083
+80/20 hot-cold (200 pages),Clock,90,8508,1492,0.8508,1492.085
+80/20 hot-cold (200 pages),Clock,100,8670,1330,0.867,1330.087
+80/20 hot-cold (200 pages),Clock,110,8818,1182,0.8818,1182.088
+80/20 hot-cold (200 pages),Clock,120,8954,1046,0.8954,1046.09
+80/20 hot-cold (200 pages),Clock,130,9069,931,0.9069,931.091
+80/20 hot-cold (200 pages),Clock,140,9173,827,0.9173,827.092
+80/20 hot-cold (200 pages),Clock,150,9298,702,0.9298,702.093
+80/20 hot-cold (200 pages),Clock,160,9398,602,0.9398,602.094
+80/20 hot-cold (200 pages),Clock,170,9497,503,0.9497,503.095
+80/20 hot-cold (200 pages),Clock,180,9616,384,0.9616,384.096
+80/20 hot-cold (200 pages),Clock,190,9698,302,0.9698,302.097
+80/20 hot-cold (200 pages),Clock,200,9800,200,0.98,200.098
+80/20 hot-cold (200 pages),ARC,10,1754,8246,0.1754,8246.018
+80/20 hot-cold (200 pages),ARC,20,3543,6457,0.3543,6457.035
+80/20 hot-cold (200 pages),ARC,30,5248,4752,0.5248,4752.052
+80/20 hot-cold (200 pages),ARC,40,6703,3297,0.6703,3297.067
+80/20 hot-cold (200 pages),ARC,50,7666,2334,0.7666,2334.077
+80/20 hot-cold (200 pages),ARC,60,8056,1944,0.8056,1944.081
+80/20 hot-cold (200 pages),ARC,70,8265,1735,0.8265,1735.083
+80/20 hot-cold (200 pages),ARC,80,8432,1568,0.8432,1568.084
+80/20 hot-cold (200 pages),ARC,90,8571,1429,0.8571,1429.086
+80/20 hot-cold (200 pages),ARC,100,8698,1302,0.8698,1302.087
+80/20 hot-cold (200 pages),ARC,110,8828,1172,0.8828,1172.088
+80/20 hot-cold (200 pages),ARC,120,8944,1056,0.8944,1056.089
+80/20 hot-cold (200 pages),ARC,130,9054,946,0.9054,946.091
+80/20 hot-cold (200 pages),ARC,140,9175,825,0.9175,825.092
+80/20 hot-cold (200 pages),ARC,150,9290,710,0.929,710.093
+80/20 hot-cold (200 pages),ARC,160,9417,583,0.9417,583.094
+80/20 hot-cold (200 pages),ARC,170,9508,492,0.9508,492.095
+80/20 hot-cold (200 pages),ARC,180,9609,391,0.9609,391.096
+80/20 hot-cold (200 pages),ARC,190,9710,290,0.971,290.097
+80/20 hot-cold (200 pages),ARC,200,9800,200,0.98,200.098
+80/20 hot-cold (200 pages),MIN,10,4391,5609,0.4391,5609.044
+80/20 hot-cold (200 pages),MIN,20,6243,3757,0.6243,3757.062
+80/20 hot-cold (200 pages),MIN,30,7383,2617,0.7383,2617.074
+80/20 hot-cold (200 pages),MIN,40,8118,1882,0.8118,1882.081
+80/20 hot-cold (200 pages),MIN,50,8543,1457,0.8543,1457.085
+80/20 hot-cold (200 pages),MIN,60,8791,1209,0.8791,1209.088
+80/20 hot-cold (200 pages),MIN,70,8973,1027,0.8973,1027.09
+80/20 hot-cold (200 pages),MIN,80,9115,885,0.9115,885.091
+80/20 hot-cold (200 pages),MIN,90,9236,764,0.9236,764.092
+80/20 hot-cold (200 pages),MIN,100,9330,670,0.933,670.093
+80/20 hot-cold (200 pages),MIN,110,9413,587,0.9413,587.094
+80/20 hot-cold (200 pages),MIN,120,9483,517,0.9483,517.095
+80/20 hot-cold (200 pages),MIN,130,9543,457,0.9543,457.095
+80/20 hot-cold (200 pages),MIN,140,9603,397,0.9603,397.096
+80/20 hot-cold (200 pages),MIN,150,9655,345,0.9655,345.097
+80/20 hot-cold (200 pages),MIN,160,9695,305,0.9695,305.097
+80/20 hot-cold (200 pages),MIN,170,9725,275,0.9725,275.097
+80/20 hot-cold (200 pages),MIN,180,9755,245,0.9755,245.098
+80/20 hot-cold (200 pages),MIN,190,9784,216,0.9784,216.098
+80/20 hot-cold (200 pages),MIN,200,9800,200,0.98,200.098
+Loop over 100 pages,FIFO,10,0,10000,0.0,10000.0
+Loop over 100 pages,FIFO,20,0,10000,0.0,10000.0
+Loop over 100 pages,FIFO,30,0,10000,0.0,10000.0
+Loop over 100 pages,FIFO,40,0,10000,0.0,10000.0
+Loop over 100 pages,FIFO,50,0,10000,0.0,10000.0
+Loop over 100 pages,FIFO,60,0,10000,0.0,10000.0
+Loop over 100 pages,FIFO,70,0,10000,0.0,10000.0
+Loop over 100 pages,FIFO,80,0,10000,0.0,10000.0
+Loop over 100 pages,FIFO,90,0,10000,0.0,10000.0
+Loop over 100 pages,FIFO,100,9900,100,0.99,100.099
+Loop over 100 pages,FIFO,110,9900,100,0.99,100.099
+Loop over 100 pages,FIFO,120,9900,100,0.99,100.099
+Loop over 100 pages,FIFO,130,9900,100,0.99,100.099
+Loop over 100 pages,FIFO,140,9900,100,0.99,100.099
+Loop over 100 pages,FIFO,150,9900,100,0.99,100.099
+Loop over 100 pages,FIFO,160,9900,100,0.99,100.099
+Loop over 100 pages,FIFO,170,9900,100,0.99,100.099
+Loop over 100 pages,FIFO,180,9900,100,0.99,100.099
+Loop over 100 pages,FIFO,190,9900,100,0.99,100.099
+Loop over 100 pages,FIFO,200,9900,100,0.99,100.099
+Loop over 100 pages,Random,10,0,10000,0.0,10000.0
+Loop over 100 pages,Random,20,58,9942,0.0058,9942.001
+Loop over 100 pages,Random,30,406,9594,0.0406,9594.004
+Loop over 100 pages,Random,40,1045,8955,0.1045,8955.01
+Loop over 100 pages,Random,50,1947,8053,0.1947,8053.019
+Loop over 100 pages,Random,60,3227,6773,0.3227,6773.032
+Loop over 100 pages,Random,70,4643,5357,0.4643,5357.046
+Loop over 100 pages,Random,80,6193,3807,0.6193,3807.062
+Loop over 100 pages,Random,90,7949,2051,0.7949,2051.079
+Loop over 100 pages,Random,100,9900,100,0.99,100.099
+Loop over 100 pages,Random,110,9900,100,0.99,100.099
+Loop over 100 pages,Random,120,9900,100,0.99,100.099
+Loop over 100 pages,Random,130,9900,100,0.99,100.099
+Loop over 100 pages,Random,140,9900,100,0.99,100.099
+Loop over 100 pages,Random,150,9900,100,0.99,100.099
+Loop over 100 pages,Random,160,9900,100,0.99,100.099
+Loop over 100 pages,Random,170,9900,100,0.99,100.099
+Loop over 100 pages,Random,180,9900,100,0.99,100.099
+Loop over 100 pages,Random,190,9900,100,0.99,100.099
+Loop over 100 pages,Random,200,9900,100,0.99,100.099
+Loop over 100 pages,LRU,10,0,10000,0.0,10000.0
+Loop over 100 pages,LRU,20,0,10000,0.0,10000.0
+Loop over 100 pages,LRU,30,0,10000,0.0,10000.0
+Loop over 100 pages,LRU,40,0,10000,0.0,10000.0
+Loop over 100 pages,LRU,50,0,10000,0.0,10000.0
+Loop over 100 pages,LRU,60,0,10000,0.0,10000.0
+Loop over 100 pages,LRU,70,0,10000,0.0,10000.0
+Loop over 100 pages,LRU,80,0,10000,0.0,10000.0
+Loop over 100 pages,LRU,90,0,10000,0.0,10000.0
+Loop over 100 pages,LRU,100,9900,100,0.99,100.099
+Loop over 100 pages,LRU,110,9900,100,0.99,100.099
+Loop over 100 pages,LRU,120,9900,100,0.99,100.099
+Loop over 100 pages,LRU,130,9900,100,0.99,100.099
+Loop over 100 pages,LRU,140,9900,100,0.99,100.099
+Loop over 100 pages,LRU,150,9900,100,0.99,100.099
+Loop over 100 pages,LRU,160,9900,100,0.99,100.099
+Loop over 100 pages,LRU,170,9900,100,0.99,100.099
+Loop over 100 pages,LRU,180,9900,100,0.99,100.099
+Loop over 100 pages,LRU,190,9900,100,0.99,100.099
+Loop over 100 pages,LRU,200,9900,100,0.99,100.099
+Loop over 100 pages,Clock,10,0,10000,0.0,10000.0
+Loop over 100 pages,Clock,20,0,10000,0.0,10000.0
+Loop over 100 pages,Clock,30,0,10000,0.0,10000.0
+Loop over 100 pages,Clock,40,0,10000,0.0,10000.0
+Loop over 100 pages,Clock,50,0,10000,0.0,10000.0
+Loop over 100 pages,Clock,60,0,10000,0.0,10000.0
+Loop over 100 pages,Clock,70,0,10000,0.0,10000.0
+Loop over 100 pages,Clock,80,0,10000,0.0,10000.0
+Loop over 100 pages,Clock,90,0,10000,0.0,10000.0
+Loop over 100 pages,Clock,100,9900,100,0.99,100.099
+Loop over 100 pages,Clock,110,9900,100,0.99,100.099
+Loop over 100 pages,Clock,120,9900,100,0.99,100.099
+Loop over 100 pages,Clock,130,9900,100,0.99,100.099
+Loop over 100 pages,Clock,140,9900,100,0.99,100.099
+Loop over 100 pages,Clock,150,9900,100,0.99,100.099
+Loop over 100 pages,Clock,160,9900,100,0.99,100.099
+Loop over 100 pages,Clock,170,9900,100,0.99,100.099
+Loop over 100 pages,Clock,180,9900,100,0.99,100.099
+Loop over 100 pages,Clock,190,9900,100,0.99,100.099
+Loop over 100 pages,Clock,200,9900,100,0.99,100.099
+Loop over 100 pages,ARC,10,0,10000,0.0,10000.0
+Loop over 100 pages,ARC,20,0,10000,0.0,10000.0
+Loop over 100 pages,ARC,30,0,10000,0.0,10000.0
+Loop over 100 pages,ARC,40,0,10000,0.0,10000.0
+Loop over 100 pages,ARC,50,0,10000,0.0,10000.0
+Loop over 100 pages,ARC,60,0,10000,0.0,10000.0
+Loop over 100 pages,ARC,70,0,10000,0.0,10000.0
+Loop over 100 pages,ARC,80,0,10000,0.0,10000.0
+Loop over 100 pages,ARC,90,0,10000,0.0,10000.0
+Loop over 100 pages,ARC,100,9900,100,0.99,100.099
+Loop over 100 pages,ARC,110,9900,100,0.99,100.099
+Loop over 100 pages,ARC,120,9900,100,0.99,100.099
+Loop over 100 pages,ARC,130,9900,100,0.99,100.099
+Loop over 100 pages,ARC,140,9900,100,0.99,100.099
+Loop over 100 pages,ARC,150,9900,100,0.99,100.099
+Loop over 100 pages,ARC,160,9900,100,0.99,100.099
+Loop over 100 pages,ARC,170,9900,100,0.99,100.099
+Loop over 100 pages,ARC,180,9900,100,0.99,100.099
+Loop over 100 pages,ARC,190,9900,100,0.99,100.099
+Loop over 100 pages,ARC,200,9900,100,0.99,100.099
+Loop over 100 pages,MIN,10,900,9100,0.09,9100.009
+Loop over 100 pages,MIN,20,1900,8100,0.19,8100.019
+Loop over 100 pages,MIN,30,2900,7100,0.29,7100.029
+Loop over 100 pages,MIN,40,3900,6100,0.39,6100.039
+Loop over 100 pages,MIN,50,4900,5100,0.49,5100.049
+Loop over 100 pages,MIN,60,5900,4100,0.59,4100.059
+Loop over 100 pages,MIN,70,6900,3100,0.69,3100.069
+Loop over 100 pages,MIN,80,7900,2100,0.79,2100.079
+Loop over 100 pages,MIN,90,8900,1100,0.89,1100.089
+Loop over 100 pages,MIN,100,9900,100,0.99,100.099
+Loop over 100 pages,MIN,110,9900,100,0.99,100.099
+Loop over 100 pages,MIN,120,9900,100,0.99,100.099
+Loop over 100 pages,MIN,130,9900,100,0.99,100.099
+Loop over 100 pages,MIN,140,9900,100,0.99,100.099
+Loop over 100 pages,MIN,150,9900,100,0.99,100.099
+Loop over 100 pages,MIN,160,9900,100,0.99,100.099
+Loop over 100 pages,MIN,170,9900,100,0.99,100.099
+Loop over 100 pages,MIN,180,9900,100,0.99,100.099
+Loop over 100 pages,MIN,190,9900,100,0.99,100.099
+Loop over 100 pages,MIN,200,9900,100,0.99,100.099
+Hot set + one-time scan,FIFO,10,1129,8871,0.1129,8871.011
+Hot set + one-time scan,FIFO,20,1980,8020,0.198,8020.02
+Hot set + one-time scan,FIFO,30,2591,7409,0.2591,7409.026
+Hot set + one-time scan,FIFO,40,3024,6976,0.3024,6976.03
+Hot set + one-time scan,FIFO,50,3335,6665,0.3335,6665.033
+Hot set + one-time scan,FIFO,60,3561,6439,0.3561,6439.036
+Hot set + one-time scan,FIFO,70,3736,6264,0.3736,6264.037
+Hot set + one-time scan,FIFO,80,3881,6119,0.3881,6119.039
+Hot set + one-time scan,FIFO,90,3999,6001,0.3999,6001.04
+Hot set + one-time scan,FIFO,100,4103,5897,0.4103,5897.041
+Hot set + one-time scan,FIFO,110,4192,5808,0.4192,5808.042
+Hot set + one-time scan,FIFO,120,4251,5749,0.4251,5749.043
+Hot set + one-time scan,FIFO,130,4314,5686,0.4314,5686.043
+Hot set + one-time scan,FIFO,140,4362,5638,0.4362,5638.044
+Hot set + one-time scan,FIFO,150,4413,5587,0.4413,5587.044
+Hot set + one-time scan,FIFO,160,4441,5559,0.4441,5559.044
+Hot set + one-time scan,FIFO,170,4479,5521,0.4479,5521.045
+Hot set + one-time scan,FIFO,180,4512,5488,0.4512,5488.045
+Hot set + one-time scan,FIFO,190,4538,5462,0.4538,5462.045
+Hot set + one-time scan,FIFO,200,4567,5433,0.4567,5433.046
+Hot set + one-time scan,Random,10,1097,8903,0.1097,8903.011
+Hot set + one-time scan,Random,20,1997,8003,0.1997,8003.02
+Hot set + one-time scan,Random,30,2560,7440,0.256,7440.026
+Hot set + one-time scan,Random,40,3024,6976,0.3024,6976.03
+Hot set + one-time scan,Random,50,3351,6649,0.3351,6649.034
+Hot set + one-time scan,Random,60,3540,6460,0.354,6460.035
+Hot set + one-time scan,Random,70,3732,6268,0.3732,6268.037
+Hot set + one-time scan,Random,80,3922,6078,0.3922,6078.039
+Hot set + one-time scan,Random,90,4080,5920,0.408,5920.041
+Hot set + one-time scan,Random,100,4086,5914,0.4086,5914.041
+Hot set + one-time scan,Random,110,4157,5843,0.4157,5843.042
+Hot set + one-time scan,Random,120,4286,5714,0.4286,5714.043
+Hot set + one-time scan,Random,130,4340,5660,0.434,5660.043
+Hot set + one-time scan,Random,140,4344,5656,0.4344,5656.043
+Hot set + one-time scan,Random,150,4326,5674,0.4326,5674.043
+Hot set + one-time scan,Random,160,4432,5568,0.4432,5568.044
+Hot set + one-time scan,Random,170,4463,5537,0.4463,5537.045
+Hot set + one-time scan,Random,180,4474,5526,0.4474,5526.045
+Hot set + one-time scan,Random,190,4547,5453,0.4547,5453.045
+Hot set + one-time scan,Random,200,4618,5382,0.4618,5382.046
+Hot set + one-time scan,LRU,10,1202,8798,0.1202,8798.012
+Hot set + one-time scan,LRU,20,2249,7751,0.2249,7751.022
+Hot set + one-time scan,LRU,30,3076,6924,0.3076,6924.031
+Hot set + one-time scan,LRU,40,3676,6324,0.3676,6324.037
+Hot set + one-time scan,LRU,50,4134,5866,0.4134,5866.041
+Hot set + one-time scan,LRU,60,4452,5548,0.4452,5548.045
+Hot set + one-time scan,LRU,70,4647,5353,0.4647,5353.046
+Hot set + one-time scan,LRU,80,4791,5209,0.4791,5209.048
+Hot set + one-time scan,LRU,90,4896,5104,0.4896,5104.049
+Hot set + one-time scan,LRU,100,4962,5038,0.4962,5038.05
+Hot set + one-time scan,LRU,110,5002,4998,0.5002,4998.05
+Hot set + one-time scan,LRU,120,5022,4978,0.5022,4978.05
+Hot set + one-time scan,LRU,130,5032,4968,0.5032,4968.05
+Hot set + one-time scan,LRU,140,5039,4961,0.5039,4961.05
+Hot set + one-time scan,LRU,150,5040,4960,0.504,4960.05
+Hot set + one-time scan,LRU,160,5040,4960,0.504,4960.05
+Hot set + one-time scan,LRU,170,5041,4959,0.5041,4959.05
+Hot set + one-time scan,LRU,180,5041,4959,0.5041,4959.05
+Hot set + one-time scan,LRU,190,5041,4959,0.5041,4959.05
+Hot set + one-time scan,LRU,200,5041,4959,0.5041,4959.05
+Hot set + one-time scan,Clock,10,1163,8837,0.1163,8837.012
+Hot set + one-time scan,Clock,20,2109,7891,0.2109,7891.021
+Hot set + one-time scan,Clock,30,2824,7176,0.2824,7176.028
+Hot set + one-time scan,Clock,40,3375,6625,0.3375,6625.034
+Hot set + one-time scan,Clock,50,3790,6210,0.379,6210.038
+Hot set + one-time scan,Clock,60,4102,5898,0.4102,5898.041
+Hot set + one-time scan,Clock,70,4319,5681,0.4319,5681.043
+Hot set + one-time scan,Clock,80,4522,5478,0.4522,5478.045
+Hot set + one-time scan,Clock,90,4651,5349,0.4651,5349.047
+Hot set + one-time scan,Clock,100,4742,5258,0.4742,5258.047
+Hot set + one-time scan,Clock,110,4812,5188,0.4812,5188.048
+Hot set + one-time scan,Clock,120,4868,5132,0.4868,5132.049
+Hot set + one-time scan,Clock,130,4899,5101,0.4899,5101.049
+Hot set + one-time scan,Clock,140,4931,5069,0.4931,5069.049
+Hot set + one-time scan,Clock,150,4943,5057,0.4943,5057.049
+Hot set + one-time scan,Clock,160,4968,5032,0.4968,5032.05
+Hot set + one-time scan,Clock,170,4963,5037,0.4963,5037.05
+Hot set + one-time scan,Clock,180,4986,5014,0.4986,5014.05
+Hot set + one-time scan,Clock,190,5009,4991,0.5009,4991.05
+Hot set + one-time scan,Clock,200,4993,5007,0.4993,5007.05
+Hot set + one-time scan,ARC,10,2195,7805,0.2195,7805.022
+Hot set + one-time scan,ARC,20,4726,5274,0.4726,5274.047
+Hot set + one-time scan,ARC,30,5019,4981,0.5019,4981.05
+Hot set + one-time scan,ARC,40,5029,4971,0.5029,4971.05
+Hot set + one-time scan,ARC,50,5033,4967,0.5033,4967.05
+Hot set + one-time scan,ARC,60,5037,4963,0.5037,4963.05
+Hot set + one-time scan,ARC,70,5037,4963,0.5037,4963.05
+Hot set + one-time scan,ARC,80,5038,4962,0.5038,4962.05
+Hot set + one-time scan,ARC,90,5040,4960,0.504,4960.05
+Hot set + one-time scan,ARC,100,5040,4960,0.504,4960.05
+Hot set + one-time scan,ARC,110,5041,4959,0.5041,4959.05
+Hot set + one-time scan,ARC,120,5041,4959,0.5041,4959.05
+Hot set + one-time scan,ARC,130,5041,4959,0.5041,4959.05
+Hot set + one-time scan,ARC,140,5041,4959,0.5041,4959.05
+Hot set + one-time scan,ARC,150,5041,4959,0.5041,4959.05
+Hot set + one-time scan,ARC,160,5041,4959,0.5041,4959.05
+Hot set + one-time scan,ARC,170,5041,4959,0.5041,4959.05
+Hot set + one-time scan,ARC,180,5041,4959,0.5041,4959.05
+Hot set + one-time scan,ARC,190,5041,4959,0.5041,4959.05
+Hot set + one-time scan,ARC,200,5041,4959,0.5041,4959.05
+Hot set + one-time scan,MIN,10,3702,6298,0.3702,6298.037
+Hot set + one-time scan,MIN,20,4967,5033,0.4967,5033.05
+Hot set + one-time scan,MIN,30,5059,4941,0.5059,4941.051
+Hot set + one-time scan,MIN,40,5079,4921,0.5079,4921.051
+Hot set + one-time scan,MIN,50,5099,4901,0.5099,4901.051
+Hot set + one-time scan,MIN,60,5119,4881,0.5119,4881.051
+Hot set + one-time scan,MIN,70,5139,4861,0.5139,4861.051
+Hot set + one-time scan,MIN,80,5159,4841,0.5159,4841.052
+Hot set + one-time scan,MIN,90,5179,4821,0.5179,4821.052
+Hot set + one-time scan,MIN,100,5199,4801,0.5199,4801.052
+Hot set + one-time scan,MIN,110,5219,4781,0.5219,4781.052
+Hot set + one-time scan,MIN,120,5239,4761,0.5239,4761.052
+Hot set + one-time scan,MIN,130,5259,4741,0.5259,4741.053
+Hot set + one-time scan,MIN,140,5279,4721,0.5279,4721.053
+Hot set + one-time scan,MIN,150,5299,4701,0.5299,4701.053
+Hot set + one-time scan,MIN,160,5319,4681,0.5319,4681.053
+Hot set + one-time scan,MIN,170,5339,4661,0.5339,4661.053
+Hot set + one-time scan,MIN,180,5359,4641,0.5359,4641.054
+Hot set + one-time scan,MIN,190,5379,4621,0.5379,4621.054
+Hot set + one-time scan,MIN,200,5399,4601,0.5399,4601.054
